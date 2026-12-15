@@ -75,14 +75,8 @@ h2 { font-size: 15px; font-weight: 600; }
 .source { display: flex; align-items: center; gap: 8px; font-size: 12px; padding: 0 8px; opacity: 0.85; }
 .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
 .dot-live { background: #22c55e; box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2); }
-.dot-snapshot { background: #f59e0b; box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2); }
 
 .main { padding: 24px 32px 48px; min-width: 0; max-width: 1280px; }
-.demo-banner {
-  background: var(--amber-bg); color: var(--amber);
-  border: 1px solid #f3dfae; border-radius: 8px;
-  padding: 6px 12px; font-size: 12.5px; margin-bottom: 20px;
-}
 
 /* Page furniture */
 .page-header { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 20px; flex-wrap: wrap; }

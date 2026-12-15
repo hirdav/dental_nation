@@ -13,7 +13,7 @@ All names and phone numbers are fictional.
 
 The app reads the Airtable base **Dental Nation CRM (Demo)**. Staff edit records in Airtable and the app shows the changes within a minute.
 
-- **No token set:** the app serves the copy of the base in `data/snapshot.json` and the sidebar reads "Demo snapshot".
+- **No token set:** the app serves the copy of the base in `data/snapshot.json`.
 - **`AIRTABLE_TOKEN` set:** the app reads Airtable live and the sidebar reads "Live from Airtable". If Airtable can't be reached, it falls back to the snapshot.
 
 | Variable | Value |

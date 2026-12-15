@@ -34,13 +34,14 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               </span>
             </div>
             <Nav pendingBookings={pending} />
-            <div className="source" title={crm.source.reason ?? "Reading the Airtable base"}>
-              <span className={`dot ${live ? "dot-live" : "dot-snapshot"}`} aria-hidden />
-              {live ? "Live from Airtable" : "Demo snapshot"}
-            </div>
+            {live && (
+              <div className="source">
+                <span className="dot dot-live" aria-hidden />
+                Live from Airtable
+              </div>
+            )}
           </aside>
           <main className="main">
-            <div className="demo-banner">Demo CRM with sample data. Names and phone numbers are fictional.</div>
             {children}
           </main>
         </div>
