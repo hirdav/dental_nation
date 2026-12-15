@@ -1,0 +1,1471 @@
+{
+ "Patients": [
+  {
+   "id": "recs6BDufNabYqNkY",
+   "fields": {
+    "Full Name": "Arjun Kalita",
+    "Phone": "+91 98640 10001",
+    "Age": 34,
+    "Gender": "Male",
+    "Address": "Zoo Road, Guwahati",
+    "Notes": "Sensitive to cold. Prefers evening slots.",
+    "Journey Status": "Treatment Completed",
+    "Registered On": "2026-10-05"
+   }
+  },
+  {
+   "id": "reciax70BvDJ5MaT7",
+   "fields": {
+    "Full Name": "Meera Sharma",
+    "Phone": "+91 98640 10002",
+    "Age": 28,
+    "Gender": "Female",
+    "Address": "Beltola, Guwahati",
+    "Notes": "Braces case, monthly adjustment.",
+    "Journey Status": "Appointment Booked",
+    "Registered On": "2026-09-12"
+   }
+  },
+  {
+   "id": "recuuWu6zo26AKMen",
+   "fields": {
+    "Full Name": "Rakesh Deka",
+    "Phone": "+91 98640 10003",
+    "Age": 52,
+    "Gender": "Male",
+    "Address": "Chandmari, Guwahati",
+    "Notes": "Diabetic. Implant on lower left molar.",
+    "Journey Status": "Appointment Booked",
+    "Registered On": "2026-11-02"
+   }
+  },
+  {
+   "id": "recNEJ4pO9GSeThRr",
+   "fields": {
+    "Full Name": "Sunita Bora",
+    "Phone": "+91 98640 10004",
+    "Age": 41,
+    "Gender": "Female",
+    "Address": "Ganeshguri, Guwahati",
+    "Journey Status": "Treatment Completed",
+    "Registered On": "2026-11-18"
+   }
+  },
+  {
+   "id": "rec9MBR4V2Y0uWS3y",
+   "fields": {
+    "Full Name": "Imran Ahmed",
+    "Phone": "+91 98640 10005",
+    "Age": 23,
+    "Gender": "Male",
+    "Address": "Hatigaon, Guwahati",
+    "Notes": "Wisdom tooth pain.",
+    "Journey Status": "Appointment Booked",
+    "Registered On": "2026-12-08"
+   }
+  },
+  {
+   "id": "recV7fvFbalWV1YQQ",
+   "fields": {
+    "Full Name": "Pallavi Gogoi",
+    "Phone": "+91 98640 10006",
+    "Age": 31,
+    "Gender": "Female",
+    "Address": "Six Mile, Guwahati",
+    "Notes": "Wedding in January, wants whitening.",
+    "Journey Status": "Appointment Booked",
+    "Registered On": "2026-12-10"
+   }
+  },
+  {
+   "id": "recdnAK7jWuHbz0QJ",
+   "fields": {
+    "Full Name": "Dipankar Das",
+    "Phone": "+91 98640 10007",
+    "Age": 46,
+    "Gender": "Male",
+    "Address": "Maligaon, Guwahati",
+    "Journey Status": "Treatment Completed",
+    "Registered On": "2026-11-25"
+   }
+  },
+  {
+   "id": "recPjJZUch4lk6mdy",
+   "fields": {
+    "Full Name": "Ritu Saikia",
+    "Phone": "+91 98640 10008",
+    "Age": 19,
+    "Gender": "Female",
+    "Address": "Jalukbari, Guwahati",
+    "Notes": "Student. Asked about braces cost.",
+    "Journey Status": "New Registration",
+    "Registered On": "2026-12-13"
+   }
+  },
+  {
+   "id": "recyFmJ8x233B59EB",
+   "fields": {
+    "Full Name": "Manoj Hazarika",
+    "Phone": "+91 98640 10009",
+    "Age": 60,
+    "Gender": "Male",
+    "Address": "Dispur, Guwahati",
+    "Notes": "On blood thinners, check before extraction.",
+    "Journey Status": "New Registration",
+    "Registered On": "2026-12-14"
+   }
+  },
+  {
+   "id": "rect6SJvfwc28tE88",
+   "fields": {
+    "Full Name": "Nandini Roy",
+    "Phone": "+91 98640 10010",
+    "Age": 37,
+    "Gender": "Female",
+    "Address": "Bhangagarh, Guwahati",
+    "Journey Status": "Appointment Booked",
+    "Registered On": "2026-12-01"
+   }
+  },
+  {
+   "id": "recK8C9voLkyvEiT8",
+   "fields": {
+    "Full Name": "Kabir Sen",
+    "Phone": "+91 98640 10011",
+    "Age": 8,
+    "Gender": "Male",
+    "Address": "Rukminigaon, Guwahati",
+    "Notes": "Child patient, accompanied by mother.",
+    "Journey Status": "Treatment Completed",
+    "Registered On": "2026-12-03"
+   }
+  },
+  {
+   "id": "recDabR6Jrk0h8bZV",
+   "fields": {
+    "Full Name": "Tara Phukan",
+    "Phone": "+91 98640 10012",
+    "Age": 55,
+    "Gender": "Female",
+    "Address": "Uzan Bazar, Guwahati",
+    "Journey Status": "New Registration",
+    "Registered On": "2026-12-15"
+   }
+  }
+ ],
+ "Doctors": [
+  {
+   "id": "rechYlKUjJ4aGwlUv",
+   "fields": {
+    "Name": "Dr. Ananya Baruah",
+    "Specialisation": "Endodontist",
+    "Active": true
+   }
+  },
+  {
+   "id": "recfF1vkL6ZrouOYt",
+   "fields": {
+    "Name": "Dr. Rohan Mehta",
+    "Specialisation": "Orthodontist",
+    "Active": true
+   }
+  },
+  {
+   "id": "rec7KdyoIZkHesvwx",
+   "fields": {
+    "Name": "Dr. Priya Nair",
+    "Specialisation": "Implantologist",
+    "Active": true
+   }
+  }
+ ],
+ "Treatment Types": [
+  {
+   "id": "rec79iSpcVL3obkcf",
+   "fields": {
+    "Name": "Checkup",
+    "Default Price": 300,
+    "Default Recall Interval": "6 months",
+    "Active": true
+   }
+  },
+  {
+   "id": "recyVdHaINr1klP4T",
+   "fields": {
+    "Name": "Teeth Cleaning",
+    "Default Price": 800,
+    "Default Recall Interval": "6 months",
+    "Active": true
+   }
+  },
+  {
+   "id": "recAjgAaT1PHSwMU8",
+   "fields": {
+    "Name": "Root Canal",
+    "Default Price": 5000,
+    "Default Recall Interval": "30 days",
+    "Active": true
+   }
+  },
+  {
+   "id": "recCo5N95sEiVquFP",
+   "fields": {
+    "Name": "Braces",
+    "Default Price": 25000,
+    "Default Recall Interval": "Monthly",
+    "Active": true
+   }
+  },
+  {
+   "id": "recobmRHOM9iWWUqU",
+   "fields": {
+    "Name": "Implant",
+    "Default Price": 35000,
+    "Default Recall Interval": "Quarterly",
+    "Active": true
+   }
+  },
+  {
+   "id": "recW55MlHy5xCPTUh",
+   "fields": {
+    "Name": "Tooth Extraction",
+    "Default Price": 1200,
+    "Default Recall Interval": "30 days",
+    "Active": true
+   }
+  },
+  {
+   "id": "reclYgxZP2AWLELni",
+   "fields": {
+    "Name": "Teeth Whitening",
+    "Default Price": 3000,
+    "Default Recall Interval": "6 months",
+    "Active": true
+   }
+  }
+ ],
+ "Appointments": [
+  {
+   "id": "rec4jtUUslEf0seid",
+   "fields": {
+    "Appointment": "Arjun Kalita · Root Canal",
+    "Scheduled At": "2026-10-08T04:30:00.000Z",
+    "Status": "Completed",
+    "Cost": 5000,
+    "Notes": "Single sitting RCT, upper right premolar.",
+    "Patient": [
+     "recs6BDufNabYqNkY"
+    ],
+    "Doctor": [
+     "rechYlKUjJ4aGwlUv"
+    ],
+    "Treatment Type": [
+     "recAjgAaT1PHSwMU8"
+    ]
+   }
+  },
+  {
+   "id": "recuAzgVjFGliIoD9",
+   "fields": {
+    "Appointment": "Arjun Kalita · Checkup",
+    "Scheduled At": "2026-11-09T12:00:00.000Z",
+    "Status": "Completed",
+    "Cost": 300,
+    "Notes": "30-day RCT follow-up, healing well.",
+    "Patient": [
+     "recs6BDufNabYqNkY"
+    ],
+    "Doctor": [
+     "rechYlKUjJ4aGwlUv"
+    ],
+    "Treatment Type": [
+     "rec79iSpcVL3obkcf"
+    ]
+   }
+  },
+  {
+   "id": "rec8U9twy2iwJq1xp",
+   "fields": {
+    "Appointment": "Arjun Kalita · Teeth Cleaning",
+    "Scheduled At": "2026-12-16T04:00:00.000Z",
+    "Status": "Booked",
+    "Cost": 800,
+    "Patient": [
+     "recs6BDufNabYqNkY"
+    ],
+    "Doctor": [
+     "rechYlKUjJ4aGwlUv"
+    ],
+    "Treatment Type": [
+     "recyVdHaINr1klP4T"
+    ]
+   }
+  },
+  {
+   "id": "reclQrs1MTyjDku6M",
+   "fields": {
+    "Appointment": "Meera Sharma · Braces",
+    "Scheduled At": "2026-09-15T05:30:00.000Z",
+    "Status": "Completed",
+    "Cost": 25000,
+    "Notes": "Braces fitted, upper and lower.",
+    "Patient": [
+     "reciax70BvDJ5MaT7"
+    ],
+    "Doctor": [
+     "recfF1vkL6ZrouOYt"
+    ],
+    "Treatment Type": [
+     "recCo5N95sEiVquFP"
+    ]
+   }
+  },
+  {
+   "id": "recu7MJcr3P1N5bd1",
+   "fields": {
+    "Appointment": "Meera Sharma · Braces adjustment",
+    "Scheduled At": "2026-11-16T05:30:00.000Z",
+    "Status": "Completed",
+    "Cost": 1500,
+    "Notes": "Wire adjustment.",
+    "Patient": [
+     "reciax70BvDJ5MaT7"
+    ],
+    "Doctor": [
+     "recfF1vkL6ZrouOYt"
+    ],
+    "Treatment Type": [
+     "recCo5N95sEiVquFP"
+    ]
+   }
+  },
+  {
+   "id": "recUc1XFATVTBUsVl",
+   "fields": {
+    "Appointment": "Meera Sharma · Braces adjustment",
+    "Scheduled At": "2026-12-15T05:30:00.000Z",
+    "Status": "Booked",
+    "Cost": 1500,
+    "Notes": "Monthly adjustment.",
+    "Patient": [
+     "reciax70BvDJ5MaT7"
+    ],
+    "Doctor": [
+     "recfF1vkL6ZrouOYt"
+    ],
+    "Treatment Type": [
+     "recCo5N95sEiVquFP"
+    ]
+   }
+  },
+  {
+   "id": "recR4NhT4Efnq9uR3",
+   "fields": {
+    "Appointment": "Rakesh Deka · Checkup",
+    "Scheduled At": "2026-11-04T04:30:00.000Z",
+    "Status": "Completed",
+    "Cost": 300,
+    "Notes": "Implant consultation, X-ray taken.",
+    "Patient": [
+     "recuuWu6zo26AKMen"
+    ],
+    "Doctor": [
+     "rec7KdyoIZkHesvwx"
+    ],
+    "Treatment Type": [
+     "rec79iSpcVL3obkcf"
+    ]
+   }
+  },
+  {
+   "id": "recfBxOTZEAUhfyq1",
+   "fields": {
+    "Appointment": "Rakesh Deka · Implant",
+    "Scheduled At": "2026-12-17T05:00:00.000Z",
+    "Status": "Booked",
+    "Cost": 35000,
+    "Notes": "Check blood sugar report before surgery.",
+    "Patient": [
+     "recuuWu6zo26AKMen"
+    ],
+    "Doctor": [
+     "rec7KdyoIZkHesvwx"
+    ],
+    "Treatment Type": [
+     "recobmRHOM9iWWUqU"
+    ]
+   }
+  },
+  {
+   "id": "recFXtXNIPJhTTAnU",
+   "fields": {
+    "Appointment": "Sunita Bora · Teeth Cleaning",
+    "Scheduled At": "2026-11-20T09:30:00.000Z",
+    "Status": "Completed",
+    "Cost": 800,
+    "Patient": [
+     "recNEJ4pO9GSeThRr"
+    ],
+    "Doctor": [
+     "rechYlKUjJ4aGwlUv"
+    ],
+    "Treatment Type": [
+     "recyVdHaINr1klP4T"
+    ]
+   }
+  },
+  {
+   "id": "recluNNEcKkfCN8Lu",
+   "fields": {
+    "Appointment": "Sunita Bora · Teeth Whitening",
+    "Scheduled At": "2026-12-12T06:30:00.000Z",
+    "Status": "Cancelled",
+    "Cost": 3000,
+    "Notes": "Patient cancelled, travelling.",
+    "Patient": [
+     "recNEJ4pO9GSeThRr"
+    ],
+    "Doctor": [
+     "recfF1vkL6ZrouOYt"
+    ],
+    "Treatment Type": [
+     "reclYgxZP2AWLELni"
+    ]
+   }
+  },
+  {
+   "id": "recXK6DKBMa42e7TQ",
+   "fields": {
+    "Appointment": "Imran Ahmed · Tooth Extraction",
+    "Scheduled At": "2026-12-15T10:30:00.000Z",
+    "Status": "Booked",
+    "Cost": 1200,
+    "Notes": "Lower right wisdom tooth.",
+    "Patient": [
+     "rec9MBR4V2Y0uWS3y"
+    ],
+    "Doctor": [
+     "rechYlKUjJ4aGwlUv"
+    ],
+    "Treatment Type": [
+     "recW55MlHy5xCPTUh"
+    ]
+   }
+  },
+  {
+   "id": "receOrI7w3mvlSYqf",
+   "fields": {
+    "Appointment": "Pallavi Gogoi · Teeth Whitening",
+    "Scheduled At": "2026-12-18T06:30:00.000Z",
+    "Status": "Booked",
+    "Cost": 3000,
+    "Patient": [
+     "recV7fvFbalWV1YQQ"
+    ],
+    "Doctor": [
+     "recfF1vkL6ZrouOYt"
+    ],
+    "Treatment Type": [
+     "reclYgxZP2AWLELni"
+    ]
+   }
+  },
+  {
+   "id": "rec9rKADtMBWLSAQr",
+   "fields": {
+    "Appointment": "Dipankar Das · Tooth Extraction",
+    "Scheduled At": "2026-11-27T08:30:00.000Z",
+    "Status": "Completed",
+    "Cost": 1200,
+    "Patient": [
+     "recdnAK7jWuHbz0QJ"
+    ],
+    "Doctor": [
+     "rec7KdyoIZkHesvwx"
+    ],
+    "Treatment Type": [
+     "recW55MlHy5xCPTUh"
+    ]
+   }
+  },
+  {
+   "id": "recOd2vacfa16WpBf",
+   "fields": {
+    "Appointment": "Dipankar Das · Checkup",
+    "Scheduled At": "2026-12-10T08:30:00.000Z",
+    "Status": "No Show",
+    "Cost": 300,
+    "Notes": "Did not turn up for follow-up. Call back.",
+    "Patient": [
+     "recdnAK7jWuHbz0QJ"
+    ],
+    "Doctor": [
+     "rec7KdyoIZkHesvwx"
+    ],
+    "Treatment Type": [
+     "rec79iSpcVL3obkcf"
+    ]
+   }
+  },
+  {
+   "id": "recTsEiThwaNHwBKB",
+   "fields": {
+    "Appointment": "Nandini Roy · Checkup",
+    "Scheduled At": "2026-12-03T05:00:00.000Z",
+    "Status": "Completed",
+    "Cost": 300,
+    "Notes": "Deep cavity found, RCT advised.",
+    "Patient": [
+     "rect6SJvfwc28tE88"
+    ],
+    "Doctor": [
+     "rechYlKUjJ4aGwlUv"
+    ],
+    "Treatment Type": [
+     "rec79iSpcVL3obkcf"
+    ]
+   }
+  },
+  {
+   "id": "rec9UNkNRB6LeaqAX",
+   "fields": {
+    "Appointment": "Nandini Roy · Root Canal",
+    "Scheduled At": "2026-12-15T08:00:00.000Z",
+    "Status": "Booked",
+    "Cost": 5000,
+    "Patient": [
+     "rect6SJvfwc28tE88"
+    ],
+    "Doctor": [
+     "rechYlKUjJ4aGwlUv"
+    ],
+    "Treatment Type": [
+     "recAjgAaT1PHSwMU8"
+    ]
+   }
+  },
+  {
+   "id": "recEBA44GsqB1Fz8R",
+   "fields": {
+    "Appointment": "Kabir Sen · Checkup",
+    "Scheduled At": "2026-12-05T11:30:00.000Z",
+    "Status": "Completed",
+    "Cost": 300,
+    "Notes": "Milk tooth, no treatment needed.",
+    "Patient": [
+     "recK8C9voLkyvEiT8"
+    ],
+    "Doctor": [
+     "recfF1vkL6ZrouOYt"
+    ],
+    "Treatment Type": [
+     "rec79iSpcVL3obkcf"
+    ]
+   }
+  }
+ ],
+ "Booking Requests": [
+  {
+   "id": "recDjrgCQdKHzVNUO",
+   "fields": {
+    "Full Name": "Bhaskar Medhi",
+    "Phone": "+91 98640 20001",
+    "Service Requested": "Tooth pain / RCT",
+    "Requested Date": "2026-12-17",
+    "Requested Time": "11:00 AM",
+    "Reason": "Severe pain in back tooth since 3 days",
+    "Source": "Website",
+    "Status": "Pending",
+    "Submitted At": "2026-12-15T02:42:00.000Z",
+    "Matched Treatment": [
+     "recAjgAaT1PHSwMU8"
+    ]
+   }
+  },
+  {
+   "id": "receNKR0Fckn0BZdn",
+   "fields": {
+    "Full Name": "Juri Kakati",
+    "Phone": "+91 98640 20002",
+    "Service Requested": "Scaling and polishing",
+    "Requested Date": "2026-12-19",
+    "Requested Time": "5:00 PM",
+    "Source": "Website",
+    "Status": "Pending",
+    "Submitted At": "2026-12-14T16:10:00.000Z",
+    "Matched Treatment": [
+     "recyVdHaINr1klP4T"
+    ]
+   }
+  },
+  {
+   "id": "recGUNPdiL0fpNkIn",
+   "fields": {
+    "Full Name": "Sameer Ali",
+    "Phone": "+91 98640 20003",
+    "Service Requested": "Invisible aligners enquiry",
+    "Requested Date": "2026-12-20",
+    "Requested Time": "Any time",
+    "Reason": "Wants to know cost and duration",
+    "Source": "WhatsApp",
+    "Status": "Pending",
+    "Submitted At": "2026-12-15T03:35:00.000Z"
+   }
+  },
+  {
+   "id": "rech8Ap6fuw7e558p",
+   "fields": {
+    "Full Name": "Pallavi Gogoi",
+    "Phone": "+91 98640 10006",
+    "Service Requested": "Teeth Whitening",
+    "Requested Date": "2026-12-18",
+    "Requested Time": "12:00 PM",
+    "Reason": "Before wedding in January",
+    "Source": "Website",
+    "Status": "Confirmed",
+    "Submitted At": "2026-12-10T04:50:00.000Z",
+    "Matched Treatment": [
+     "reclYgxZP2AWLELni"
+    ],
+    "Patient": [
+     "recV7fvFbalWV1YQQ"
+    ]
+   }
+  },
+  {
+   "id": "reclqVi73yPUtMe8L",
+   "fields": {
+    "Full Name": "Imran Ahmed",
+    "Phone": "+91 98640 10005",
+    "Service Requested": "Wisdom tooth removal",
+    "Requested Date": "2026-12-15",
+    "Requested Time": "4:00 PM",
+    "Source": "Phone Call",
+    "Status": "Confirmed",
+    "Submitted At": "2026-12-08T07:30:00.000Z",
+    "Matched Treatment": [
+     "recW55MlHy5xCPTUh"
+    ],
+    "Patient": [
+     "rec9MBR4V2Y0uWS3y"
+    ]
+   }
+  },
+  {
+   "id": "rec5wPSYIxPmlKupa",
+   "fields": {
+    "Full Name": "Test Test",
+    "Phone": "+91 00000 00000",
+    "Service Requested": "asdf",
+    "Requested Date": "2026-12-12",
+    "Requested Time": "-",
+    "Reason": "Spam submission",
+    "Source": "Website",
+    "Status": "Dismissed",
+    "Submitted At": "2026-12-10T20:44:00.000Z"
+   }
+  }
+ ],
+ "Medicines": [
+  {
+   "id": "recUlJqb0f4ScpLos",
+   "fields": {
+    "Name": "Amoxicillin",
+    "Dosage": "500mg",
+    "Instructions": "1 tablet 3x daily after food, 5 days",
+    "Category": "Antibiotic",
+    "Unit": "tablets",
+    "Reorder Level": 50,
+    "Active": true
+   }
+  },
+  {
+   "id": "recqb9KbYK4fdeZBQ",
+   "fields": {
+    "Name": "Ibuprofen",
+    "Dosage": "400mg",
+    "Instructions": "1 tablet as needed for pain, max 3x daily",
+    "Category": "Painkiller",
+    "Unit": "tablets",
+    "Reorder Level": 50,
+    "Active": true
+   }
+  },
+  {
+   "id": "recZo5r3i1tohAxmr",
+   "fields": {
+    "Name": "Paracetamol",
+    "Dosage": "650mg",
+    "Instructions": "1 tablet every 6 hours as needed",
+    "Category": "Painkiller",
+    "Unit": "tablets",
+    "Reorder Level": 50,
+    "Active": true
+   }
+  },
+  {
+   "id": "recs8qKrAoWqejn1i",
+   "fields": {
+    "Name": "Metronidazole",
+    "Dosage": "400mg",
+    "Instructions": "1 tablet 2x daily after food, 5 days",
+    "Category": "Antibiotic",
+    "Unit": "tablets",
+    "Reorder Level": 40,
+    "Active": true
+   }
+  },
+  {
+   "id": "recuBNKcXe43ly18G",
+   "fields": {
+    "Name": "Chlorhexidine Mouthwash",
+    "Dosage": "0.2%",
+    "Instructions": "Rinse 15ml twice daily, do not swallow",
+    "Category": "Antiseptic",
+    "Unit": "bottles",
+    "Reorder Level": 10,
+    "Active": true
+   }
+  },
+  {
+   "id": "recwU3LovhQd6RFl5",
+   "fields": {
+    "Name": "Diclofenac",
+    "Dosage": "50mg",
+    "Instructions": "1 tablet 2x daily after food",
+    "Category": "Painkiller",
+    "Unit": "tablets",
+    "Reorder Level": 40,
+    "Active": true
+   }
+  },
+  {
+   "id": "recaJMYfcpEIcvr9L",
+   "fields": {
+    "Name": "Clindamycin",
+    "Dosage": "300mg",
+    "Instructions": "1 capsule 3x daily, 5 days",
+    "Category": "Antibiotic",
+    "Unit": "capsules",
+    "Reorder Level": 30,
+    "Active": true
+   }
+  },
+  {
+   "id": "recAgpDenDJBzCEfe",
+   "fields": {
+    "Name": "Vitamin B Complex",
+    "Dosage": "Standard",
+    "Instructions": "1 tablet daily after breakfast",
+    "Category": "Supplement",
+    "Unit": "tablets",
+    "Reorder Level": 30,
+    "Active": true
+   }
+  },
+  {
+   "id": "recQzuUU1X8ZKHjwF",
+   "fields": {
+    "Name": "Betadine Gel",
+    "Dosage": "Topical",
+    "Instructions": "Apply thin layer to affected area 2x daily",
+    "Category": "Antiseptic",
+    "Unit": "tubes",
+    "Reorder Level": 8,
+    "Active": true
+   }
+  },
+  {
+   "id": "recQAt1DKuowG3Oec",
+   "fields": {
+    "Name": "Pantoprazole",
+    "Dosage": "40mg",
+    "Instructions": "1 tablet before breakfast if on antibiotics",
+    "Category": "Gastric",
+    "Unit": "tablets",
+    "Reorder Level": 30,
+    "Active": true
+   }
+  }
+ ],
+ "Stock Ledger": [
+  {
+   "id": "recHLRE1SRKl9T7Eu",
+   "fields": {
+    "Entry": "Amoxicillin · Opening stock",
+    "Quantity Change": 200,
+    "Reason": "Opening Stock",
+    "Date": "2026-10-01",
+    "Medicine": [
+     "recUlJqb0f4ScpLos"
+    ]
+   }
+  },
+  {
+   "id": "recEuQkEVM7vBsdBA",
+   "fields": {
+    "Entry": "Ibuprofen · Opening stock",
+    "Quantity Change": 150,
+    "Reason": "Opening Stock",
+    "Date": "2026-10-01",
+    "Medicine": [
+     "recqb9KbYK4fdeZBQ"
+    ]
+   }
+  },
+  {
+   "id": "rec3nKfpiB9Y9K50M",
+   "fields": {
+    "Entry": "Paracetamol · Opening stock",
+    "Quantity Change": 200,
+    "Reason": "Opening Stock",
+    "Date": "2026-10-01",
+    "Medicine": [
+     "recZo5r3i1tohAxmr"
+    ]
+   }
+  },
+  {
+   "id": "recjt9kMj2YVmDl9E",
+   "fields": {
+    "Entry": "Metronidazole · Opening stock",
+    "Quantity Change": 100,
+    "Reason": "Opening Stock",
+    "Date": "2026-10-01",
+    "Medicine": [
+     "recs8qKrAoWqejn1i"
+    ]
+   }
+  },
+  {
+   "id": "recxRgKHa6DSmzl2k",
+   "fields": {
+    "Entry": "Chlorhexidine Mouthwash · Opening stock",
+    "Quantity Change": 12,
+    "Reason": "Opening Stock",
+    "Date": "2026-10-01",
+    "Medicine": [
+     "recuBNKcXe43ly18G"
+    ]
+   }
+  },
+  {
+   "id": "recnf4KvtzFcm7qU4",
+   "fields": {
+    "Entry": "Diclofenac · Opening stock",
+    "Quantity Change": 45,
+    "Reason": "Opening Stock",
+    "Date": "2026-10-01",
+    "Medicine": [
+     "recwU3LovhQd6RFl5"
+    ]
+   }
+  },
+  {
+   "id": "reca8fmQvudZrXj8p",
+   "fields": {
+    "Entry": "Clindamycin · Opening stock",
+    "Quantity Change": 60,
+    "Reason": "Opening Stock",
+    "Date": "2026-10-01",
+    "Medicine": [
+     "recaJMYfcpEIcvr9L"
+    ]
+   }
+  },
+  {
+   "id": "reco42skPmSPogSrN",
+   "fields": {
+    "Entry": "Vitamin B Complex · Opening stock",
+    "Quantity Change": 90,
+    "Reason": "Opening Stock",
+    "Date": "2026-10-01",
+    "Medicine": [
+     "recAgpDenDJBzCEfe"
+    ]
+   }
+  },
+  {
+   "id": "recTGtpARStpuzUbi",
+   "fields": {
+    "Entry": "Betadine Gel · Opening stock",
+    "Quantity Change": 6,
+    "Reason": "Opening Stock",
+    "Date": "2026-10-01",
+    "Medicine": [
+     "recQzuUU1X8ZKHjwF"
+    ]
+   }
+  },
+  {
+   "id": "recXglRAb1ajrEVvF",
+   "fields": {
+    "Entry": "Pantoprazole · Opening stock",
+    "Quantity Change": 80,
+    "Reason": "Opening Stock",
+    "Date": "2026-10-01",
+    "Medicine": [
+     "recQAt1DKuowG3Oec"
+    ]
+   }
+  },
+  {
+   "id": "reco0tzv9ynM89MO9",
+   "fields": {
+    "Entry": "Amoxicillin · Prescribed",
+    "Quantity Change": -15,
+    "Reason": "Prescribed",
+    "Note": "Prescription — Arjun Kalita",
+    "Date": "2026-10-08",
+    "Medicine": [
+     "recUlJqb0f4ScpLos"
+    ]
+   }
+  },
+  {
+   "id": "rec3DcNA2lpIxnVe9",
+   "fields": {
+    "Entry": "Diclofenac · Prescribed",
+    "Quantity Change": -10,
+    "Reason": "Prescribed",
+    "Note": "Prescription — Arjun Kalita",
+    "Date": "2026-10-08",
+    "Medicine": [
+     "recwU3LovhQd6RFl5"
+    ]
+   }
+  },
+  {
+   "id": "rectpbklMnuAATuZX",
+   "fields": {
+    "Entry": "Pantoprazole · Prescribed",
+    "Quantity Change": -5,
+    "Reason": "Prescribed",
+    "Note": "Prescription — Arjun Kalita",
+    "Date": "2026-10-08",
+    "Medicine": [
+     "recQAt1DKuowG3Oec"
+    ]
+   }
+  },
+  {
+   "id": "recu2QqekIqri2Itb",
+   "fields": {
+    "Entry": "Amoxicillin · Prescribed",
+    "Quantity Change": -15,
+    "Reason": "Prescribed",
+    "Note": "Prescription — Dipankar Das",
+    "Date": "2026-11-27",
+    "Medicine": [
+     "recUlJqb0f4ScpLos"
+    ]
+   }
+  },
+  {
+   "id": "recImu6eFjfcU67os",
+   "fields": {
+    "Entry": "Ibuprofen · Prescribed",
+    "Quantity Change": -10,
+    "Reason": "Prescribed",
+    "Note": "Prescription — Dipankar Das",
+    "Date": "2026-11-27",
+    "Medicine": [
+     "recqb9KbYK4fdeZBQ"
+    ]
+   }
+  },
+  {
+   "id": "rec8uuQUFoC8JpDXt",
+   "fields": {
+    "Entry": "Chlorhexidine Mouthwash · Prescribed",
+    "Quantity Change": -1,
+    "Reason": "Prescribed",
+    "Note": "Prescription — Dipankar Das",
+    "Date": "2026-11-27",
+    "Medicine": [
+     "recuBNKcXe43ly18G"
+    ]
+   }
+  },
+  {
+   "id": "recnAmc3jLnF3OzgR",
+   "fields": {
+    "Entry": "Chlorhexidine Mouthwash · Prescribed",
+    "Quantity Change": -1,
+    "Reason": "Prescribed",
+    "Note": "Prescription — Sunita Bora",
+    "Date": "2026-11-20",
+    "Medicine": [
+     "recuBNKcXe43ly18G"
+    ]
+   }
+  },
+  {
+   "id": "rectM4P5hOtX8rOTi",
+   "fields": {
+    "Entry": "Vitamin B Complex · Prescribed",
+    "Quantity Change": -10,
+    "Reason": "Prescribed",
+    "Note": "Prescription — Sunita Bora",
+    "Date": "2026-11-20",
+    "Medicine": [
+     "recAgpDenDJBzCEfe"
+    ]
+   }
+  },
+  {
+   "id": "rec82eStQhGwWUshI",
+   "fields": {
+    "Entry": "Paracetamol · Restock",
+    "Quantity Change": 100,
+    "Reason": "Restock",
+    "Note": "Monthly supplier order",
+    "Date": "2026-11-15",
+    "Medicine": [
+     "recZo5r3i1tohAxmr"
+    ]
+   }
+  },
+  {
+   "id": "rec57ZUHihH5WtNAd",
+   "fields": {
+    "Entry": "Betadine Gel · Damaged / expired",
+    "Quantity Change": -6,
+    "Reason": "Damaged / Expired",
+    "Note": "Batch expired, discarded",
+    "Date": "2026-12-01",
+    "Medicine": [
+     "recQzuUU1X8ZKHjwF"
+    ]
+   }
+  },
+  {
+   "id": "reckqgUwLpRr5Kthb",
+   "fields": {
+    "Entry": "Ibuprofen · Correction",
+    "Quantity Change": -4,
+    "Reason": "Correction",
+    "Note": "Physical count mismatch",
+    "Date": "2026-12-05",
+    "Medicine": [
+     "recqb9KbYK4fdeZBQ"
+    ]
+   }
+  }
+ ],
+ "Prescription Templates": [
+  {
+   "id": "recLWhspp2gzmwvwA",
+   "fields": {
+    "Template Name": "Post-Extraction Standard",
+    "Notes": "Standard post-extraction care",
+    "Active": true,
+    "Treatment Type": [
+     "recW55MlHy5xCPTUh"
+    ],
+    "Medicines": [
+     "recUlJqb0f4ScpLos",
+     "recqb9KbYK4fdeZBQ",
+     "recuBNKcXe43ly18G"
+    ]
+   }
+  },
+  {
+   "id": "recl8Z0UBC6War9xO",
+   "fields": {
+    "Template Name": "Root Canal Follow-up",
+    "Notes": "After RCT sitting",
+    "Active": true,
+    "Treatment Type": [
+     "recAjgAaT1PHSwMU8"
+    ],
+    "Medicines": [
+     "recUlJqb0f4ScpLos",
+     "recwU3LovhQd6RFl5",
+     "recQAt1DKuowG3Oec"
+    ]
+   }
+  },
+  {
+   "id": "recOrthiWFsGm1JvU",
+   "fields": {
+    "Template Name": "Cleaning Aftercare",
+    "Notes": "Mild sensitivity care",
+    "Active": true,
+    "Treatment Type": [
+     "recyVdHaINr1klP4T"
+    ],
+    "Medicines": [
+     "recuBNKcXe43ly18G",
+     "recAgpDenDJBzCEfe"
+    ]
+   }
+  },
+  {
+   "id": "recwGKlQHYMqLCjN7",
+   "fields": {
+    "Template Name": "Implant Post-Op",
+    "Notes": "Post-implant surgery",
+    "Active": true,
+    "Treatment Type": [
+     "recobmRHOM9iWWUqU"
+    ],
+    "Medicines": [
+     "recaJMYfcpEIcvr9L",
+     "recwU3LovhQd6RFl5",
+     "recQzuUU1X8ZKHjwF",
+     "recQAt1DKuowG3Oec"
+    ]
+   }
+  },
+  {
+   "id": "recU931u6PFpy8LM8",
+   "fields": {
+    "Template Name": "Braces Adjustment Pain Relief",
+    "Notes": "After wire adjustment",
+    "Active": true,
+    "Treatment Type": [
+     "recCo5N95sEiVquFP"
+    ],
+    "Medicines": [
+     "recqb9KbYK4fdeZBQ"
+    ]
+   }
+  },
+  {
+   "id": "reccKHoTHAcXQSWbG",
+   "fields": {
+    "Template Name": "General Infection Control",
+    "Notes": "General purpose antibiotic course",
+    "Active": true,
+    "Medicines": [
+     "recs8qKrAoWqejn1i",
+     "recZo5r3i1tohAxmr"
+    ]
+   }
+  }
+ ],
+ "Prescriptions": [
+  {
+   "id": "rec257UF73ut7CP4p",
+   "fields": {
+    "Prescription": "Rx · Arjun Kalita · 8 Oct 2026",
+    "Date": "2026-10-08",
+    "Advice": "Avoid chewing on the right side for 48 hours.",
+    "Patient": [
+     "recs6BDufNabYqNkY"
+    ],
+    "Prescribed By": [
+     "rechYlKUjJ4aGwlUv"
+    ]
+   }
+  },
+  {
+   "id": "recSb3THMULTCWrl6",
+   "fields": {
+    "Prescription": "Rx · Sunita Bora · 20 Nov 2026",
+    "Date": "2026-11-20",
+    "Advice": "Use a soft brush for one week.",
+    "Patient": [
+     "recNEJ4pO9GSeThRr"
+    ],
+    "Prescribed By": [
+     "rechYlKUjJ4aGwlUv"
+    ]
+   }
+  },
+  {
+   "id": "recXxdcOp4cjw9fCe",
+   "fields": {
+    "Prescription": "Rx · Dipankar Das · 27 Nov 2026",
+    "Date": "2026-11-27",
+    "Advice": "No spitting or hot food for 24 hours. Ice pack if swelling.",
+    "Patient": [
+     "recdnAK7jWuHbz0QJ"
+    ],
+    "Prescribed By": [
+     "rec7KdyoIZkHesvwx"
+    ]
+   }
+  }
+ ],
+ "Prescription Items": [
+  {
+   "id": "recqmkD2gLGbCBAqd",
+   "fields": {
+    "Item": "Amoxicillin",
+    "Dosage": "500mg",
+    "Instructions": "1 tablet 3x daily after food, 5 days",
+    "Quantity": 15,
+    "Prescription": [
+     "rec257UF73ut7CP4p"
+    ],
+    "Medicine": [
+     "recUlJqb0f4ScpLos"
+    ]
+   }
+  },
+  {
+   "id": "recrdzmriitIX757u",
+   "fields": {
+    "Item": "Diclofenac",
+    "Dosage": "50mg",
+    "Instructions": "1 tablet 2x daily after food",
+    "Quantity": 10,
+    "Prescription": [
+     "rec257UF73ut7CP4p"
+    ],
+    "Medicine": [
+     "recwU3LovhQd6RFl5"
+    ]
+   }
+  },
+  {
+   "id": "recskr8BkZwipxMC8",
+   "fields": {
+    "Item": "Pantoprazole",
+    "Dosage": "40mg",
+    "Instructions": "1 tablet before breakfast",
+    "Quantity": 5,
+    "Prescription": [
+     "rec257UF73ut7CP4p"
+    ],
+    "Medicine": [
+     "recQAt1DKuowG3Oec"
+    ]
+   }
+  },
+  {
+   "id": "recFPHu5MT5VE7DWG",
+   "fields": {
+    "Item": "Chlorhexidine Mouthwash",
+    "Dosage": "0.2%",
+    "Instructions": "Rinse 15ml twice daily, do not swallow",
+    "Quantity": 1,
+    "Prescription": [
+     "recSb3THMULTCWrl6"
+    ],
+    "Medicine": [
+     "recuBNKcXe43ly18G"
+    ]
+   }
+  },
+  {
+   "id": "recwK4ajh72XJhcAs",
+   "fields": {
+    "Item": "Vitamin B Complex",
+    "Dosage": "Standard",
+    "Instructions": "1 tablet daily after breakfast",
+    "Quantity": 10,
+    "Prescription": [
+     "recSb3THMULTCWrl6"
+    ],
+    "Medicine": [
+     "recAgpDenDJBzCEfe"
+    ]
+   }
+  },
+  {
+   "id": "reczxkRRxAWVQF2Gu",
+   "fields": {
+    "Item": "Amoxicillin",
+    "Dosage": "500mg",
+    "Instructions": "1 tablet 3x daily after food, 5 days",
+    "Quantity": 15,
+    "Prescription": [
+     "recXxdcOp4cjw9fCe"
+    ],
+    "Medicine": [
+     "recUlJqb0f4ScpLos"
+    ]
+   }
+  },
+  {
+   "id": "rec6LritgNl050C0X",
+   "fields": {
+    "Item": "Ibuprofen",
+    "Dosage": "400mg",
+    "Instructions": "1 tablet as needed for pain, max 3x daily",
+    "Quantity": 10,
+    "Prescription": [
+     "recXxdcOp4cjw9fCe"
+    ],
+    "Medicine": [
+     "recqb9KbYK4fdeZBQ"
+    ]
+   }
+  },
+  {
+   "id": "recZjMTqtqdRwO0xa",
+   "fields": {
+    "Item": "Chlorhexidine Mouthwash",
+    "Dosage": "0.2%",
+    "Instructions": "Rinse 15ml twice daily, start after 24 hours",
+    "Quantity": 1,
+    "Prescription": [
+     "recXxdcOp4cjw9fCe"
+    ],
+    "Medicine": [
+     "recuBNKcXe43ly18G"
+    ]
+   }
+  }
+ ],
+ "Message Log": [
+  {
+   "id": "recOC3P7Z0b7Tz0jh",
+   "fields": {
+    "Message": "Booking confirmation · Meera Sharma",
+    "Message Type": "Booking Confirmation",
+    "Body Preview": "Hi Meera, your appointment at Dental Nation is confirmed for 15 Dec, 11:00 AM with Dr. Rohan Mehta.",
+    "Status": "Read",
+    "Sent At": "2026-12-08T06:35:00.000Z",
+    "Patient": [
+     "reciax70BvDJ5MaT7"
+    ],
+    "Appointment": [
+     "recUc1XFATVTBUsVl"
+    ]
+   }
+  },
+  {
+   "id": "reczbETDH9xkTh4XX",
+   "fields": {
+    "Message": "Reminder · Meera Sharma",
+    "Message Type": "Appointment Reminder",
+    "Body Preview": "Reminder: your braces adjustment at Dental Nation is tomorrow at 11:00 AM.",
+    "Status": "Delivered",
+    "Sent At": "2026-12-14T05:30:00.000Z",
+    "Patient": [
+     "reciax70BvDJ5MaT7"
+    ],
+    "Appointment": [
+     "recUc1XFATVTBUsVl"
+    ]
+   }
+  },
+  {
+   "id": "recC2THBw4PWKEkmZ",
+   "fields": {
+    "Message": "Booking confirmation · Imran Ahmed",
+    "Message Type": "Booking Confirmation",
+    "Body Preview": "Hi Imran, your appointment at Dental Nation is confirmed for 15 Dec, 4:00 PM with Dr. Ananya Baruah.",
+    "Status": "Read",
+    "Sent At": "2026-12-08T07:50:00.000Z",
+    "Patient": [
+     "rec9MBR4V2Y0uWS3y"
+    ],
+    "Appointment": [
+     "recXK6DKBMa42e7TQ"
+    ]
+   }
+  },
+  {
+   "id": "recAUmauxUocvVeiw",
+   "fields": {
+    "Message": "Reminder · Imran Ahmed",
+    "Message Type": "Appointment Reminder",
+    "Body Preview": "Reminder: your tooth extraction at Dental Nation is tomorrow at 4:00 PM.",
+    "Status": "Failed",
+    "Sent At": "2026-12-14T10:30:00.000Z",
+    "Patient": [
+     "rec9MBR4V2Y0uWS3y"
+    ],
+    "Appointment": [
+     "recXK6DKBMa42e7TQ"
+    ]
+   }
+  },
+  {
+   "id": "reciYTd9oti1jqkug",
+   "fields": {
+    "Message": "Booking confirmation · Nandini Roy",
+    "Message Type": "Booking Confirmation",
+    "Body Preview": "Hi Nandini, your appointment at Dental Nation is confirmed for 15 Dec, 1:30 PM with Dr. Ananya Baruah.",
+    "Status": "Delivered",
+    "Sent At": "2026-12-03T05:40:00.000Z",
+    "Patient": [
+     "rect6SJvfwc28tE88"
+    ],
+    "Appointment": [
+     "rec9UNkNRB6LeaqAX"
+    ]
+   }
+  },
+  {
+   "id": "recH5LiLi72q5oeXa",
+   "fields": {
+    "Message": "Booking confirmation · Rakesh Deka",
+    "Message Type": "Booking Confirmation",
+    "Body Preview": "Hi Rakesh, your appointment at Dental Nation is confirmed for 17 Dec, 10:30 AM with Dr. Priya Nair.",
+    "Status": "Sent",
+    "Sent At": "2026-12-09T04:30:00.000Z",
+    "Patient": [
+     "recuuWu6zo26AKMen"
+    ],
+    "Appointment": [
+     "recfBxOTZEAUhfyq1"
+    ]
+   }
+  },
+  {
+   "id": "recRtikwvDsyvi8Oy",
+   "fields": {
+    "Message": "Booking confirmation · Pallavi Gogoi",
+    "Message Type": "Booking Confirmation",
+    "Body Preview": "Hi Pallavi, your appointment at Dental Nation is confirmed for 18 Dec, 12:00 PM with Dr. Rohan Mehta.",
+    "Status": "Read",
+    "Sent At": "2026-12-10T05:15:00.000Z",
+    "Patient": [
+     "recV7fvFbalWV1YQQ"
+    ],
+    "Appointment": [
+     "receOrI7w3mvlSYqf"
+    ]
+   }
+  },
+  {
+   "id": "recK8WuUgD5zNBQ6h",
+   "fields": {
+    "Message": "Reminder · Arjun Kalita",
+    "Message Type": "Appointment Reminder",
+    "Body Preview": "Reminder: your teeth cleaning at Dental Nation is tomorrow at 9:30 AM.",
+    "Status": "Queued",
+    "Patient": [
+     "recs6BDufNabYqNkY"
+    ],
+    "Appointment": [
+     "rec8U9twy2iwJq1xp"
+    ]
+   }
+  },
+  {
+   "id": "recit2SYV6kCJ2BTS",
+   "fields": {
+    "Message": "Thank you · Kabir Sen",
+    "Message Type": "Thank You",
+    "Body Preview": "Thank you for visiting Dental Nation. We hope Kabir is feeling great!",
+    "Status": "Read",
+    "Sent At": "2026-12-05T13:00:00.000Z",
+    "Patient": [
+     "recK8C9voLkyvEiT8"
+    ],
+    "Appointment": [
+     "recEBA44GsqB1Fz8R"
+    ]
+   }
+  },
+  {
+   "id": "recFRs0AAy8GbRBq1",
+   "fields": {
+    "Message": "Recall · Sunita Bora",
+    "Message Type": "Recall Reminder",
+    "Body Preview": "Hi Sunita, it's time to plan your next cleaning at Dental Nation. Reply to book a slot.",
+    "Status": "Queued",
+    "Patient": [
+     "recNEJ4pO9GSeThRr"
+    ]
+   }
+  }
+ ]
+}
