@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageHeader } from "@/components/ui";
+import { Avatar, PageHeader } from "@/components/ui";
 import { getCRM, JOURNEY_STAGES } from "@/lib/crm";
-import { formatDate, initials, slug } from "@/lib/format";
+import { formatDate, slug } from "@/lib/format";
 
 export const metadata: Metadata = { title: "Patient Journey" };
 
@@ -11,22 +11,20 @@ export default async function JourneyPage() {
 
   return (
     <>
-      <PageHeader title="Patient Journey" subtitle="Every patient, grouped by where they stand" />
+      <PageHeader title={<>Patient<br />Journey</>} subtitle="Every patient, grouped by where they stand" />
       <div className="board">
         {JOURNEY_STAGES.map((stage) => {
           const list = crm.patients.filter((p) => p.status === stage);
           return (
-            <section key={stage} className={`column column-${slug(stage)}`}>
+            <section key={stage} className={`glass column column-${slug(stage)}`}>
               <h2 className="column-title">
                 {stage}
                 <span className="tab-count">{list.length}</span>
               </h2>
               {list.length === 0 && <div className="empty">No patients in this stage.</div>}
               {list.map((p) => (
-                <Link key={p.id} href={`/patients/${p.id}`} className="card kcard">
-                  <span className="avatar" aria-hidden>
-                    {initials(p.name)}
-                  </span>
+                <Link key={p.id} href={`/patients/${p.id}`} className="kcard">
+                  <Avatar name={p.name} />
                   <span className="kcard-body">
                     <span className="person-name">{p.name}</span>
                     <span className="person-sub">{p.phone}</span>

@@ -18,7 +18,7 @@ export default async function BookingRequestsPage({ searchParams }: Props) {
 
   return (
     <>
-      <PageHeader title="Booking Requests" subtitle="Requests from the website, WhatsApp and phone. Staff confirm them into appointments in Airtable." />
+      <PageHeader title={<>Booking<br />Requests</>} subtitle="Requests from the website, WhatsApp and phone. Staff confirm them into appointments in Airtable." />
 
       <Tabs
         current={slug(current)}
@@ -31,14 +31,14 @@ export default async function BookingRequestsPage({ searchParams }: Props) {
       />
 
       {rows.length === 0 ? (
-        <div className="card">
+        <div className="glass">
           <Empty>No {current.toLowerCase()} requests.</Empty>
         </div>
       ) : (
         <div className="request-grid">
           {rows.map((b) => (
-            <article key={b.id} className="card request">
-              <div className="timeline-head">
+            <article key={b.id} className="glass request">
+              <div className="row-between">
                 <strong className="request-name">{b.name}</strong>
                 <Badge value={b.source} />
               </div>

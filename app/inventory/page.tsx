@@ -15,7 +15,7 @@ export default async function InventoryPage({ searchParams }: Props) {
 
   return (
     <>
-      <PageHeader title="Inventory" subtitle={low ? `${low} medicine${low === 1 ? "" : "s"} need restocking` : "All medicines in stock"} />
+      <PageHeader title={<>Clinic<br />Inventory</>} subtitle={low ? `${low} medicine${low === 1 ? "" : "s"} need restocking` : "All medicines in stock"} />
       <Tabs
         current={current}
         items={[
@@ -25,7 +25,7 @@ export default async function InventoryPage({ searchParams }: Props) {
         ]}
       />
 
-      <div className="card table-wrap">
+      <div className="glass table-wrap">
         {current === "medicines" && (
           <table className="table">
             <thead>

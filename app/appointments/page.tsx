@@ -42,7 +42,7 @@ export default async function AppointmentsPage({ searchParams }: Props) {
   return (
     <>
       <PageHeader
-        title="Appointments"
+        title={<>Appointment<br />Calendar</>}
         subtitle={view === "day" && date ? longDay(date) : `${rows.length} appointments`}
         actions={
           view === "day" && date ? (
@@ -89,12 +89,12 @@ export default async function AppointmentsPage({ searchParams }: Props) {
       </div>
 
       {rows.length === 0 ? (
-        <div className="card">
+        <div className="glass">
           <Empty>No appointments for this view.</Empty>
         </div>
       ) : (
         [...groups.entries()].map(([day, list]) => (
-          <section key={day} className="card day-group">
+          <section key={day} className="glass day-group">
             <h2 className="day-title">
               {day === "unscheduled" ? "Unscheduled" : longDay(day)}
               {day === today && <span className="pill">Today</span>}

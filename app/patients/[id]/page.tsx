@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Badge, Empty, PageHeader, Panel } from "@/components/ui";
+import { CalendarCheck, Pill, Wallet } from "lucide-react";
+import { PatientDetails, ProfileCard } from "@/components/patient";
+import { AppointmentTile } from "@/components/tiles";
+import { Badge, Empty, Kpi, PageHeader, Panel } from "@/components/ui";
 import { getCRM, JOURNEY_STAGES } from "@/lib/crm";
-import { formatDate, formatDateTime, formatMoney } from "@/lib/format";
+import { formatDate, formatDateTime, formatMoney, formatShortDate } from "@/lib/format";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -26,103 +28,107 @@ export default async function PatientPage({ params }: Props) {
 
   return (
     <>
-      <p className="crumb">
-        <Link href="/patients" className="link">
-          ← Patients
-        </Link>
-      </p>
-      <PageHeader title={p.name} subtitle={`Registered ${formatDate(p.registeredOn)}`} actions={<Badge value={p.status} />} />
+      <PageHeader
+        back="/patients"
+        title={
+          <>
+            Patient
+            <br />
+            Information
+          </>
+        }
+        actions={
+          <div className="kpis">
+            <Kpi
+              icon={<Wallet size={18} />}
+              value={formatMoney(p.totalBilled)}
+              label={
+                <>
+                  Billed across
+                  <br />
+                  {p.visits} visit{p.visits === 1 ? "" : "s"}
+                </>
+              }
+            />
+            <Kpi
+              icon={<CalendarCheck size={18} />}
+              value={p.nextAppointment ? formatShortDate(p.nextAppointment) : "—"}
+              chip={p.nextAppointment ? "booked" : undefined}
+              chipTone="blue"
+              label={
+                <>
+                  Next
+                  <br />
+                  appointment
+                </>
+              }
+            />
+            <Kpi
+              icon={<Pill size={18} />}
+              value={rx.length}
+              label={
+                <>
+                  Prescriptions
+                  <br />
+                  on file
+                </>
+              }
+            />
+          </div>
+        }
+      />
 
-      <ol className="stepper" aria-label="Patient journey">
-        {JOURNEY_STAGES.map((s, i) => (
-          <li key={s} className={i < stageIndex ? "done" : i === stageIndex ? "current" : ""}>
-            <span className="step-dot" aria-hidden>
-              {i < stageIndex ? "✓" : i + 1}
-            </span>
-            {s}
-          </li>
-        ))}
-      </ol>
-
-      <div className="grid-2 grid-profile">
-        <Panel title="Details">
-          <dl className="details">
-            <dt>Phone</dt>
-            <dd>{p.phone || "—"}</dd>
-            <dt>Age</dt>
-            <dd>{p.age ?? "—"}</dd>
-            <dt>Gender</dt>
-            <dd>{p.gender || "—"}</dd>
-            <dt>Address</dt>
-            <dd>{p.address || "—"}</dd>
-            <dt>Visits</dt>
-            <dd>{p.visits}</dd>
-            <dt>Total billed</dt>
-            <dd>{formatMoney(p.totalBilled)}</dd>
-            <dt>Notes</dt>
-            <dd>{p.notes || "—"}</dd>
-          </dl>
-        </Panel>
-
-        <Panel title={`Appointments (${appts.length})`}>
+      <div className="dash">
+        <Panel title="Appointment History" className="span-2">
           {appts.length === 0 ? (
-            <Empty>No appointments yet.</Empty>
+            <Empty>No appointments yet. Book one in Airtable and it appears here.</Empty>
           ) : (
-            <ul className="timeline">
+            <div className="tile-grid">
               {appts.map((a) => (
-                <li key={a.id}>
-                  <div className="timeline-head">
-                    <strong>{a.treatmentName}</strong>
-                    <Badge value={a.status} />
-                  </div>
-                  <div className="muted">
-                    {formatDateTime(a.scheduledAt)} · {a.doctorName} · {formatMoney(a.cost)}
-                  </div>
-                  {a.notes && <div className="timeline-note">{a.notes}</div>}
-                </li>
+                <AppointmentTile key={a.id} a={a} showPatient={false} />
               ))}
-            </ul>
+            </div>
           )}
         </Panel>
 
-        <Panel title={`Prescriptions (${rx.length})`}>
+        <ProfileCard patient={p} tag={`Registered ${formatShortDate(p.registeredOn)}`} />
+
+        <Panel title="Prescriptions">
           {rx.length === 0 ? (
             <Empty>No prescriptions.</Empty>
           ) : (
             rx.map((r) => (
               <div key={r.id} className="rx">
-                <div className="timeline-head">
+                <div className="row-between">
                   <strong>{formatDate(r.date)}</strong>
-                  <span className="muted">{r.doctorName}</span>
+                  <span className="muted small">{r.doctorName}</span>
                 </div>
-                <table className="table table-compact">
-                  <tbody>
-                    {r.items.map((i, n) => (
-                      <tr key={n}>
-                        <td>
-                          <strong>{i.name}</strong> <span className="muted">{i.dosage}</span>
-                          <div className="muted small">{i.instructions}</div>
-                        </td>
-                        <td className="num nowrap">× {i.quantity ?? "—"}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-                {r.advice && <div className="timeline-note">Advice: {r.advice}</div>}
+                <ul className="rx-items">
+                  {r.items.map((i, n) => (
+                    <li key={n}>
+                      <span>
+                        <strong>{i.name}</strong> <span className="muted">{i.dosage}</span>
+                        <span className="muted small block">{i.instructions}</span>
+                      </span>
+                      <span className="chip chip-white">× {i.quantity ?? "—"}</span>
+                    </li>
+                  ))}
+                </ul>
+                {r.advice && <div className="note">Advice: {r.advice}</div>}
               </div>
             ))
           )}
         </Panel>
 
-        <Panel title={`WhatsApp messages (${msgs.length})`}>
+        <Panel title="WhatsApp Messages">
           {msgs.length === 0 ? (
             <Empty>No messages.</Empty>
           ) : (
-            <ul className="timeline">
+            <ul className="msg-list">
               {msgs.map((m) => (
                 <li key={m.id}>
-                  <div className="timeline-head">
-                    <strong>{m.type}</strong>
+                  <div className="row-between">
+                    <strong className="small">{m.type}</strong>
                     <Badge value={m.status} />
                   </div>
                   <div className="bubble">{m.body}</div>
@@ -131,6 +137,19 @@ export default async function PatientPage({ params }: Props) {
               ))}
             </ul>
           )}
+        </Panel>
+
+        <Panel title="Detailed Information">
+          <ol className="steps" aria-label="Patient journey">
+            {JOURNEY_STAGES.map((s, i) => (
+              <li key={s} className={i < stageIndex ? "done" : i === stageIndex ? "current" : ""} title={s}>
+                <span className="step-bar" />
+                <span className="step-label">{s}</span>
+              </li>
+            ))}
+          </ol>
+          <PatientDetails patient={p} />
+          {p.notes && <div className="note">{p.notes}</div>}
         </Panel>
       </div>
     </>

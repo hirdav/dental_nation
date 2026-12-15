@@ -24,7 +24,7 @@ export default async function PatientsPage({ searchParams }: Props) {
 
   return (
     <>
-      <PageHeader title="Patients" subtitle={`${crm.patients.length} patients on record`} />
+      <PageHeader title={<>Patient<br />Directory</>} subtitle={`${crm.patients.length} patients on record`} />
 
       <div className="toolbar">
         <Tabs
@@ -45,7 +45,7 @@ export default async function PatientsPage({ searchParams }: Props) {
         </form>
       </div>
 
-      <div className="card table-wrap">
+      <div className="glass table-wrap">
         {rows.length === 0 ? (
           <Empty>No patients match.</Empty>
         ) : (
